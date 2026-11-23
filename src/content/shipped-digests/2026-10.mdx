@@ -1,0 +1,12 @@
+---
+title: October 2026
+start: 2026-10-01
+end: 2026-10-31
+created: 2026-11-01
+---
+
+October brought some useful additions to Jazz's data model. I added read-only computed columns, so an app can calculate values from other fields without storing another copy. Writable column transforms can now use context from the same row, such as whether a price is stored in cents or dollars. I also added a way to capture a branch's current state as a frozen base, so a draft can keep that view while the live data changes.
+
+Reliability work centred on changes getting stuck or lost during interruptions. I made pending browser writes recover when their background worker disappears, and fixed an upload deadlock where a full outgoing queue stopped the client reading the acknowledgements it needed. Account selection now waits for storage to finish before opening a session. Failed streaming uploads also abort without waiting indefinitely for an application's cleanup callback.
+
+On the query side, I removed repeated preparation and unnecessary copying, while retaining the existing permission checks. I fixed grouped results that selected the wrong pages or disagreed between fresh reads and live updates, including groups containing missing values. Native storage now refuses unrecognised directory contents before opening SQLite, so it does not create a new database beside unrelated files.
