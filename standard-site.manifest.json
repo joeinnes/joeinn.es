@@ -4625,6 +4625,11 @@
       "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n2qpegsa6w2v",
       "docCid": "bafyreignod2wlbizyuugb5t6535jugugpwki7dxyosn6bguhw2vsprhpoq",
       "contentHash": "sha256:9b32c03bdb28e76c4b552585ccd6b3fd055f3a2ab65bae9139578c2943b3f340"
+    },
+    "shipped-digests:2026-10": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n4nb3k5zp42v",
+      "docCid": "bafyreichnwblhkcqnffq7uupoyaensrpgxved3vjrcisiymdrcwihdp2va",
+      "contentHash": "sha256:ae754130726309477fe8db39a6696c1cc51bb7a40eb4b60bf44673d4be118954"
     }
   }
 }
