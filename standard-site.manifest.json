@@ -4630,6 +4630,996 @@
       "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n4nb3k5zp42v",
       "docCid": "bafyreichnwblhkcqnffq7uupoyaensrpgxved3vjrcisiymdrcwihdp2va",
       "contentHash": "sha256:ae754130726309477fe8db39a6696c1cc51bb7a40eb4b60bf44673d4be118954"
+    },
+    "i-shipped:accepting-device-sessions-vouched-for-by-a-backend": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam34nqn2z",
+      "docCid": "bafyreiazaiwmdf5dcbpbdlchyawelntss3jtrkroc5yuc6u6ezovtqbdyy",
+      "contentHash": "sha256:31487c17e490ba98f1645df7bf3211a959d5d3c06312601814e8ee56a27e7e5e"
+    },
+    "i-shipped:adding-an-opt-in-permission-for-reading-history": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam36ayt2c",
+      "docCid": "bafyreiexjn6e4gmoa454yp5cl33cxktlh3rxho2ptdfdzimt3sftgpo3wu",
+      "contentHash": "sha256:f83218f4b0688a92c1a2b630ac8834b581f34b8bb92960a4a0983c17911c6e78"
+    },
+    "i-shipped:adding-bindings-for-encrypted-text-merging": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3b3do2q",
+      "docCid": "bafyreibo4zzbwkpogkk4nm45qmzxoggcek3wrl7knk6xwzcvntwjecuc7q",
+      "contentHash": "sha256:2a0c99d435b7adf74a735009e23c043ec18f6b3081ccc2e4768c9a1f1811d36c"
+    },
+    "i-shipped:adding-client-bindings-for-reads-from-the-past": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3clos2j",
+      "docCid": "bafyreifaetyel5f3gsdibfdo6g642ygoz4ym7tyndusxs4nmfmzqzos2hm",
+      "contentHash": "sha256:325c01553b6ff6187c1d29cd24a54314fe96d80f644295997639a0d0d170e8c4"
+    },
+    "i-shipped:adding-client-hooks-for-encrypted-apps": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3eddl2c",
+      "docCid": "bafyreihccmh3czxgx3c7yazw45yi55347ocgwmr2siegwv66sw4fgssi54",
+      "contentHash": "sha256:5306c91c0c41930592e957a115e672f615da20fc13a5e63fc49446b52a6977ff"
+    },
+    "i-shipped:adding-encrypted-values-and-key-recovery-tools": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3g4xd2c",
+      "docCid": "bafyreiemhm4nldlqq475w7s63dblx2rhm6xzfqwsknyxp2gh4266gdetzq",
+      "contentHash": "sha256:4bc2ce1e1aeb948c4ff15e4ca3cee7cdd087146ca8b4a7953ff48aa3cabae7be"
+    },
+    "i-shipped:adding-encryption-records-and-their-permissions": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3ieqn2z",
+      "docCid": "bafyreiakqr2lbbovevple5sp4vr6gtudeft7xosutbyiiaiicvc2vruvru",
+      "contentHash": "sha256:97f14f3b11703cc845ea23f8ed891d89af29ac37ecbb0a1b3b524098db2c6cce"
+    },
+    "i-shipped:adding-gated-encrypted-text-columns": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3k2hf2z",
+      "docCid": "bafyreiaclj27r6p235i6czafartajfijpbfrr6obrt3qziix3i7rgpnnxe",
+      "contentHash": "sha256:1ba1b5baeec7d94641544a2440e0fe7ab0454912b2d1baebef916434c715adf2"
+    },
+    "i-shipped:adding-permission-addresses-for-encrypted-records": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3lo7n2z",
+      "docCid": "bafyreibbcr7in3evbqar2m2kzo3yjy47d234q72uws5s4xej3ehvrbu7lm",
+      "contentHash": "sha256:10e2ec50b13aff2adae6b8a8aec8a99820482aaff60bcc0870023eb84ef28903"
+    },
+    "i-shipped:adding-post-quantum-encryption-key-primitives": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3na532l",
+      "docCid": "bafyreib7d6kgrfmiyccaamanpkzxfzhffcsgf2grd6ve5d22sj3frqkgvm",
+      "contentHash": "sha256:211952ef35ce4dfa0260a4fa8ab17abe2d2e7f6f67b49a70b9762537182b676b"
+    },
+    "i-shipped:adding-post-quantum-signing-building-blocks": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3oubc2j",
+      "docCid": "bafyreiafgps5mzuixttqfkajrsexbpv3iwttlirsl4hdtpncykpr4o5uvu",
+      "contentHash": "sha256:cb220c10a5c30c31fde91a60bbc8214dc5c8d701280e73f7cc05532de3dcb7ec"
+    },
+    "i-shipped:adding-private-storage-for-encrypted-clients": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3qpvd2v",
+      "docCid": "bafyreifdjd27tiu6rwvlkfniisxz2z7ezeotvona5dx2m2r5w6oimu26ry",
+      "contentHash": "sha256:32a3c8526a87d07165e28b605c033e5cc143727c61af18aa14cc911532863b2d"
+    },
+    "i-shipped:adding-server-support-for-reads-from-the-past": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3s5s32v",
+      "docCid": "bafyreihgjpi5ywym7rk26ow4kpidztsf52g2jlfbw2prwv3gztjogbajpe",
+      "contentHash": "sha256:44b5035c34bfa23d1e4d7c8622651135ae76979fcc36e2e63ac83975e4777d9f"
+    },
+    "i-shipped:adding-time-travel-reads-to-native-clients": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3tokd2c",
+      "docCid": "bafyreifyqj5x7wm54e753etuh3nn6o5ftxzwx5ibfzwddqn2cw5fbpwnyi",
+      "contentHash": "sha256:254d2b6be9adf5d077b7af46c791d1b45cabe977eb712005dc9ad8fdf9d02cac"
+    },
+    "i-shipped:applying-one-off-read-results-at-the-right-snapshot": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3v4x52z",
+      "docCid": "bafyreih2grd3jry7mmb5t2xw22mmtdpulwwhntfuqoexor5nrbpgvxrgsm",
+      "contentHash": "sha256:07f775bea9a6c434c16741d4a57bae4133f50dded296a37b764ab1492798991e"
+    },
+    "i-shipped:approving-and-recovering-encryption-devices": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3ws5t2c",
+      "docCid": "bafyreighl6h7rdupjgfuknjxhho2jidr376mlbnpkflfm5jfg5b2yhjrsi",
+      "contentHash": "sha256:1a5ed7fb163e96e6877ff3ce9619b3ba8fecc633e5dc63579482a90a76145c73"
+    },
+    "i-shipped:authenticating-held-keys-when-they-are-first-saved": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3y7le23",
+      "docCid": "bafyreidyi5qteljzq5v5igljqrdunfhoddrawt57xmtzdhskzw54fvaqqq",
+      "contentHash": "sha256:62dc9df92ff2fb85db537709e33880052d3129f3200f25cd2786473bc3a83a12"
+    },
+    "i-shipped:avoiding-repeated-copies-of-staged-batch-rows": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam3zntp2n",
+      "docCid": "bafyreiadxhoobdxiujoabvgf22zy7kcgbfpacf7upwuf3czddlt3lcoq5q",
+      "contentHash": "sha256:2595bcfe6aeb358856362efe9611660ebb533497bb5da3b2e6eabcfc9ab4a90e"
+    },
+    "i-shipped:avoiding-reused-ports-in-backend-tests": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam43kgq2d",
+      "docCid": "bafyreiavkvz3radsbbpwm2ujv2lf5v3gsb2n7vls3gsqu7pm4rk6wacdva",
+      "contentHash": "sha256:f1278637202abb3d65701778a5592d876bb38b76d8b368255aa0fb342f4665a7"
+    },
+    "i-shipped:benchmarking-encrypted-text-with-concurrent-writers": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam46ozi2d",
+      "docCid": "bafyreib6pmmsilkub67piby2okdhekloio6fy6qayjbz5dt3sjzxbsijne",
+      "contentHash": "sha256:1b927209d1049521e0d82611810a7d945ddce49b1cd68130b88e4b7ad80731f4"
+    },
+    "i-shipped:bringing-beta-1-and-async-storage-into-encryption-work": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4abwt2v",
+      "docCid": "bafyreicxtcdcgxtqyeftxejsafvq5bp5d7eix6cajwwzkjr2i4lot4yhgi",
+      "contentHash": "sha256:ad36a7d16f8692dfea8f6cbd13548617790bb6926b07b0e213d2c0ede3de431d"
+    },
+    "i-shipped:bringing-encryption-to-native-app-bindings": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4bwrh2v",
+      "docCid": "bafyreib22a2utv7lkkmamsiqgeo7rty3h5k4suqrkxz37twcfbw5qkc2yi",
+      "contentHash": "sha256:43b5f5db9a05e52cc0fb0e117c9f71f3319478d4be812694c4459e8126cf8d55"
+    },
+    "i-shipped:bringing-encryption-to-react-native-and-expo": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4dhh22j",
+      "docCid": "bafyreiheqmqzsls5p4obzcjfzqclxhb76c6wsuzx6z2mgbhm3edu4o6lw4",
+      "contentHash": "sha256:fd66e5a126f9b6c6c23a846d6f14f38d56670de536d22ce16f3abf84795d1db3"
+    },
+    "i-shipped:bringing-the-encryption-stack-together-with-main": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4f7632v",
+      "docCid": "bafyreifovfjkvxtdjunxtdwgu3qragkbgldodv7c2ri3logy7vfq7aoz6e",
+      "contentHash": "sha256:609753e869a6dc7a6eb06bb00eee91b0055a7c44c8a36913beba70b969956211"
+    },
+    "i-shipped:bringing-the-latest-main-changes-into-encryption-work": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4grvc2j",
+      "docCid": "bafyreidsfiigctwa7qozh3wh5fb6fpna6jvqzqd6y5ugzke4ys2yfti634",
+      "contentHash": "sha256:070327ecae80ccbb670a87e0df791a383ee67e2ab2260482bd0bad093846c56e"
+    },
+    "i-shipped:building-a-small-encrypted-chat-example": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4ibwl2h",
+      "docCid": "bafyreiczxafffwemtlulcuxgrjzrobjfuep4z4rvyhzcoifb6o2jv6dhny",
+      "contentHash": "sha256:942d7688eaf6e778178c5ea315e0d953028a18bb5014755ecb91d35a7527ecc3"
+    },
+    "i-shipped:caching-recently-assembled-large-values": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4jsr32h",
+      "docCid": "bafyreih7pym3vgzjno3sbomdejwwiclyiyt7ebi2uzzl5yusdvdtutne4u",
+      "contentHash": "sha256:a86b0bf84cbf2fa024d86c1d476931a5918932498d818aed9c8378e29215b5d1"
+    },
+    "i-shipped:catching-incorrect-encrypted-merge-results-in-fuzz-tests": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4lfe22j",
+      "docCid": "bafyreiae27mewmceotvbcizkabevntrsq6nm3hbv2ky7k6n2ayqrolzrla",
+      "contentHash": "sha256:6b5e977870a6a278f56f60f329731e5cbd59a887b39b0e8bfd7d65a81d4817e7"
+    },
+    "i-shipped:checking-and-joining-a-new-encryption-device": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4mvfd2h",
+      "docCid": "bafyreidjbl5gn2lrvq6w44zwt2jon5izathltnynca7nessttntd7m7reu",
+      "contentHash": "sha256:f6bcbe4d12d518dbd3aa4fa4cfef395ca7770d6d7c40c0f4d6c79696b0058cba"
+    },
+    "i-shipped:checking-both-current-and-past-access-to-history": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4od422j",
+      "docCid": "bafyreihemzjelprytqeqicyxm5zuijwvmic2wxrniyq7hqjpbcnnicumb4",
+      "contentHash": "sha256:d699e05a9d90ed43cf5f8f6623ec6eaf6f1f01c3aebab0191d0837c951840559"
+    },
+    "i-shipped:checking-branches-before-encrypted-text-is-merged": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4ps632h",
+      "docCid": "bafyreig33hpxucefgisvv7l4tpixb6hrechuxnct4yhsgtzj5xjtcr6fpa",
+      "contentHash": "sha256:3766a2fd1ba85a9ddb386ecc101feedf5397374eab31acb1eb7774d483821797"
+    },
+    "i-shipped:checking-device-approval-against-accepted-keys": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4rfed2l",
+      "docCid": "bafyreie7cm3xilvusa6nkdvspds4lhnqouweqq2kbltumyxavps26egnui",
+      "contentHash": "sha256:130b38b57a235d2317de4b86163d2bb0b7bd128cd136f3e1561831a9b7c5c0db"
+    },
+    "i-shipped:checking-encrypted-merge-resolution-rows": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4t3cx2n",
+      "docCid": "bafyreifknqzx42offc5s5mp4eefwmtpvmrvmpck3hpl6bkm64jvftzrwca",
+      "contentHash": "sha256:9dd18bbd2514b7b951df0c8215d68c7ddb93fb13195e68335b78fa10db8b9b2f"
+    },
+    "i-shipped:checking-remote-redirects-on-every-request": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4uyxd2c",
+      "docCid": "bafyreihyfqdgvzhk4ql7fp4n6pajfbpvboo66sypwhhn3ew2m2ej2q6pqq",
+      "contentHash": "sha256:f0f8ccecd75792058a656ddbcd5f5dcb6d2eb20cb6abd03e04149c7e19ff86eb"
+    },
+    "i-shipped:checking-session-changes-with-that-sessions-claims": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4wgu32c",
+      "docCid": "bafyreiggalvlnbblate5h3lydbgambgvpt55gggtcoghf35w4apvz3euri",
+      "contentHash": "sha256:ac24862034a59ef5a909b2b05d4657d41b090501cbdcfb62ce4b3e3f9e9ad1d4"
+    },
+    "i-shipped:checking-space-membership-using-local-data": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4xvco23",
+      "docCid": "bafyreiektwaa6ubqin2nwxog5yvfnptmwrlpmmuw3ioc5f3lt3ffzn4x2q",
+      "contentHash": "sha256:080475637f22e83fd861ade77720586df33f20b28f870e271a3c331b83b2a23f"
+    },
+    "i-shipped:checking-text-merge-results-in-every-shipped-build": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam4zcg72v",
+      "docCid": "bafyreifxf65iopt34mwlai67gkwwphnttnfjkngt7xhgqdxla4bqijeu2e",
+      "contentHash": "sha256:6ccc79003358da88a8ac23c65604ca63e137e633f94d13473eb941a3ad0b1fb2"
+    },
+    "i-shipped:clarifying-encryption-limits-across-client-types": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam52r632l",
+      "docCid": "bafyreigiqvawd2e236quzpskl5p5kee2s53ksguq3m6jj6ehym6vgid5mi",
+      "contentHash": "sha256:ad33268ffdb5f74e2d39f75da7d1f283386d0cfeb4af95999ca7489c308a57a0"
+    },
+    "i-shipped:clarifying-membership-waits-and-hiding-link-hooks": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam54buu23",
+      "docCid": "bafyreiaxxdke4w5xchpqu3r5qaxhosqnmpgnnpd3yljnj7pzqbcvrr52zq",
+      "contentHash": "sha256:42e044ac21db9c9fd21e6f41c3eff9a5663ad6cc8d9ef503067ea230cb636ebe"
+    },
+    "i-shipped:cleaning-up-failed-go-streaming-uploads": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam55pks2z",
+      "docCid": "bafyreiby2frajcu3gp4wytvt7voudzul63ef5546avlpnsjlfiw3sczbte",
+      "contentHash": "sha256:8a331b2229f2044fe2d4d9f2a90efdc06f4e430b1ab71c513c52456fa18bb30f"
+    },
+    "i-shipped:clearing-queued-membership-work-after-delivery": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam577yh2n",
+      "docCid": "bafyreicq2tz2u5kzesskjkrc2sin2qxjju3xkpslq6laiawarqxxzssbx4",
+      "contentHash": "sha256:1426a363dc72ece272b50e50fec82e4de1ac9f67d28afc966a28126a5e87d45f"
+    },
+    "i-shipped:clearing-rejected-writes-from-other-tabs": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5auri2d",
+      "docCid": "bafyreidgji2uls6nmnozwlauzihcqj334gnc4knup2egz622jeq5xe552e",
+      "contentHash": "sha256:bc72edd6f323ac438a4e629b91231e2d52dce5e1a144976aeb4642c4f1220e13"
+    },
+    "i-shipped:closing-encryption-review-gaps-before-merging": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5dotx2v",
+      "docCid": "bafyreibcjq36gfpuejdnphiqkt2hefmpitldgqhvspjoig52cx3wzgjsau",
+      "contentHash": "sha256:87821e2201a633ff5f6c32c83af027f61284c8fa349d1ab44ea7cfec9bb18eec"
+    },
+    "i-shipped:closing-several-encryption-follow-up-gaps": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5hbza2d",
+      "docCid": "bafyreihuvnm7smmuxpju24bffpqb2lchrybqyx6nb2z75nxyei2macxpiu",
+      "contentHash": "sha256:5f28d9a56ebff145a31d831b060fe16de91b7ed9000ba274901ca9b94998b705"
+    },
+    "i-shipped:covering-a-masked-image-case-in-encrypted-merge-fuzzing": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5ju4h2v",
+      "docCid": "bafyreiaidduak7gfjyo75tppuzt5yaynj2dheqsxzrlf6bciuxjtotg2ey",
+      "contentHash": "sha256:34abaf4b821c20583387043b6ea4c1360b3262d6e455d46a012e9669de8c537f"
+    },
+    "i-shipped:creating-encrypted-spaces-and-settling-key-reports": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5lsqc2z",
+      "docCid": "bafyreienxuhk2rqxa3zpkmbus53o5i5sdmdy24pnnoivhkehhxr4z5id64",
+      "contentHash": "sha256:2b691df1c8fbdb833d49ffa99e2a0b5b98c01ae605eb370dda92567862157ad0"
+    },
+    "i-shipped:declaring-encrypted-spaces-in-app-schemas": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5ndc22j",
+      "docCid": "bafyreig4zkryqu5r3tmnen3grrmddfxaej47luc5xbv6nnnnl6r3e6khs4",
+      "contentHash": "sha256:74cffb8675bfaa8913e673ac12b44656ffc17c1d9997c440c127114d46f4ecb7"
+    },
+    "i-shipped:declaring-encryption-needs-in-app-schemas": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5ox2c2j",
+      "docCid": "bafyreigqhlkbvczih7umq4plncvhot4snekzbxprekrqfnlzvlbjusj644",
+      "contentHash": "sha256:4cbde9910f4925a0b18e22fca4e23b501b3c92c6d50d62b3dfe8ee268b4aae48"
+    },
+    "i-shipped:delivering-space-keys-and-repairing-missing-ones": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5qitl2c",
+      "docCid": "bafyreiedyycxe5b22c6s3ixamoclgpw3uvpdhkmkxevo4rnskwcm2jacdy",
+      "contentHash": "sha256:a3da99d9cb2cd436994cc1ac1c908d89408f0cbec46e042d3af7e7cb4ed16961"
+    },
+    "i-shipped:documenting-account-recovery-after-a-key-lockout": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5rtxx2v",
+      "docCid": "bafyreibrujnglxh6kn3xohbxdn3xaizemeift3bn6btbxadhn4w7xk3v4i",
+      "contentHash": "sha256:bd7e88454181969c7861cf225bf2b39c9818bca4cf4885b7f2038b6846e1ef3f"
+    },
+    "i-shipped:documenting-post-quantum-device-sign-in": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5tf6w23",
+      "docCid": "bafyreibt7hz357jqzgdxgag6mrdjm5z2ortmrnz4e4luv2zb42ws47b6ja",
+      "contentHash": "sha256:e5ecc4084008fb5ce53caac4949995ea13af7ebd04db506718454d7116c5e946"
+    },
+    "i-shipped:documenting-post-quantum-end-to-end-encryption": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5uxdy2d",
+      "docCid": "bafyreieo7p4h7iixur74bmk7nv53krkblfpkl3pkfpe2dbfawfq7de7eeu",
+      "contentHash": "sha256:9e4d042ec286f59d3b8f32ab22a72bf92c8d2f99876fca4519cdc55b52aa8f99"
+    },
+    "i-shipped:documenting-the-encrypted-text-merge-release": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5webi2d",
+      "docCid": "bafyreiavmffa533xtveqtrfdz63jcbf2otvej2exnf7iacktsm2nu7a7jq",
+      "contentHash": "sha256:4375a8b373f989ac909a094c7713e778b9dc56efdd05bedf9a4bfbfe8a84473c"
+    },
+    "i-shipped:enabling-encrypted-text-merges-after-review": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5xt5i2d",
+      "docCid": "bafyreidhso6ixy2fpsoqb476b67d7wexjaliirgrcrljivtbl5dbf2hipq",
+      "contentHash": "sha256:b0a818eb095a2519044b8da548c9a8effd64a00533937bf621bf3610eb1d6b0a"
+    },
+    "i-shipped:ending-key-delivery-waits-when-a-client-goes-offline": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam5zach2v",
+      "docCid": "bafyreif4xbc236f7inlfp6biecuhzqgyejoa5n7udvwhlanfycdtryhxwq",
+      "contentHash": "sha256:a38920c08a0728928f20bc68cca4c89523d86f1cd2341c19af4a65c86267a858"
+    },
+    "i-shipped:ending-slow-upload-test-rounds-when-nothing-is-sent": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam62q5p2v",
+      "docCid": "bafyreia65bogdeyfdrzeojei7sq7vurjftoqk3nudlvvjirydn3mioaiii",
+      "contentHash": "sha256:3ed9f75ffc28eb7baa86d765e5fc17092988978c15b4e48c50b8768304625c10"
+    },
+    "i-shipped:explaining-missing-row-edits-in-the-native-api": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam647wq2d",
+      "docCid": "bafyreia23523clpikejmljv4arrrgfty2mlbl26a3q3cibpdjsyiu7nhbq",
+      "contentHash": "sha256:6f38206ff8f498ca68248f097a7cd02221bad4a00da80ee2d34d0c0a016eb868"
+    },
+    "i-shipped:explaining-reports-for-unreadable-rows": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam65n4y2t",
+      "docCid": "bafyreiejoj3gtnkb6shq6j7v7bbvqy5ctfnmnawc7r5s7f2bdgujwggvlu",
+      "contentHash": "sha256:c3daf43bbdc22479ba0cc49355778b6178e401bf4f31a090eb9caa74634e7921"
+    },
+    "i-shipped:explaining-schema-changes-for-encrypted-data": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam676lc2j",
+      "docCid": "bafyreiclzkn2dv6umwg4r5vofnuwiowf467mxewcwcqtf5iwedrkt374bu",
+      "contentHash": "sha256:0858ed11d26ac31c76516084a907e0db57533d26f0823f83288daa2ac1c8bb6f"
+    },
+    "i-shipped:explaining-what-to-do-after-a-device-is-lost": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6asfd2v",
+      "docCid": "bafyreiahh4h6gdq4iuww3rkfgvvjf6udfchgqelvy25a6jrmdlxyjtx2jq",
+      "contentHash": "sha256:a6dd902219de50b9422ed7c1242dc3c749cba63cbb907fcf1244ef3e75cf53e8"
+    },
+    "i-shipped:filling-short-pages-after-staged-writes": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6cd3i2d",
+      "docCid": "bafyreibym2oo2owza2juvmlgmlpo6ggworcqnz7o4ix2omcekbs7n3wxke",
+      "contentHash": "sha256:b829fa4e5a295f92ca921d48a5da0abc24c2c8e29a6e761562e8cd44d071b720"
+    },
+    "i-shipped:finding-browser-device-accounts-under-the-app-id": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6dwci2t",
+      "docCid": "bafyreigxfjsrbminl5rqxkzj7uhnwc6nh5p75xs7vnzrtck2gv3n5xk7i4",
+      "contentHash": "sha256:a299682c7e5ca2fbc9b35fbce0fbe08744ae17072a1f9406e24cc32df7e284ee"
+    },
+    "i-shipped:finding-keys-that-arrive-during-an-encryption-check": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6ffkh2v",
+      "docCid": "bafyreibhvx2g26ecltbqaqgjeqhuzhzptwkvrhsfe5c44a7kckvnkemy2a",
+      "contentHash": "sha256:4d62ce43fff3360c30cf8cc03848ba453f29a90613775856d880f12f8c65bbcd"
+    },
+    "i-shipped:finishing-only-the-history-version-a-lookup-found": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6gwya2t",
+      "docCid": "bafyreiadzzuaryhkqmmuy3cdxnpn5zflfyc7zq2n5imzdbz6xdc4ve4wyq",
+      "contentHash": "sha256:8fa24022ef91995c6e8d689230b3497c683a9cb2dd21be341288e2e71c46f5e7"
+    },
+    "i-shipped:fixing-lint-issues-in-encryption-client-tests": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6id2m23",
+      "docCid": "bafyreibananulnx6dmbsmq43oswd5gonu3qbqypguehsihw7cimv5wcmci",
+      "contentHash": "sha256:8e4f6686569ec61242cbcbb97a1c019bd8ceef11d73598f27088ff162936b194"
+    },
+    "i-shipped:fixing-production-links-in-cli-built-docs": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6jpy423",
+      "docCid": "bafyreibrixcepkonrve7vlnreafzq54ome5kecezv5qtl4re37qtbckwui",
+      "contentHash": "sha256:43242c59bb92e3d1357192196d3677d077cfe412f1dfda8d241c7fa1ad426f85"
+    },
+    "i-shipped:fixing-review-issues-in-held-key-storage": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6lbrv2z",
+      "docCid": "bafyreihudga2ib64ydf2rrqq2gfaowphdedui3uklfiik3debmhhz7awr4",
+      "contentHash": "sha256:c26a8e1502fe5ce1f3b9054f173e8cb7bc833451498bda2e57e7799839c37df4"
+    },
+    "i-shipped:fixing-rough-edges-in-encryption-cleanup": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6msu72v",
+      "docCid": "bafyreidxygohkdzqupi6sijxfekqii6odkkq6r6ah5bmbw65ian2vj2ao4",
+      "contentHash": "sha256:4cf9b6316d94add8d5b235821dc1c9582b37c50de0c5f3b598cd578d73d45a1d"
+    },
+    "i-shipped:following-access-checks-through-sync-support": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6ohwa2d",
+      "docCid": "bafyreiancb5lslz2fmejelev6yefbjynptpok5gdijfry3wzojkq2nf7si",
+      "contentHash": "sha256:c8b9851c84342d05831f2df4340d0d1704321791cbc85628ad46f521bc68d77e"
+    },
+    "i-shipped:following-related-rows-into-held-query-results": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6pq5k2z",
+      "docCid": "bafyreieiuzhhb22fc2ghg4x36pdeha3yh52w4capaqk2bkrloujmsmkidm",
+      "contentHash": "sha256:0260b5750bb593a2a9e38ef94d3407c29c654652fde24b766c73dae9f9512452"
+    },
+    "i-shipped:following-up-on-verified-encryption-key-history": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6rbra2d",
+      "docCid": "bafyreicsqzixx5nyxu2knqs2w343y672vgcfrbvcvm2w5jjd2utdobmzji",
+      "contentHash": "sha256:c888e1230e7e30369149c4a685da03546204fc0093605f6091accdef5a731639"
+    },
+    "i-shipped:forgetting-merge-details-after-an-upload-finishes": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6sm5v2z",
+      "docCid": "bafyreiesbn6w6bxwc6e6ekstwqx76ye7mvgbbuybduy63mt2ksoi2sk2tu",
+      "contentHash": "sha256:8a45416d7302a7d54545ad6737d29a4e8f99094aaec7258b55a060af08984445"
+    },
+    "i-shipped:giving-each-shape-benchmark-a-clean-canvas": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6u35l2l",
+      "docCid": "bafyreianykhltql4xxo6sngykcdbg34wqxk5dgt5lsabuamvceu24xyzsi",
+      "contentHash": "sha256:ea425ab7e371596070a718f3cbbf03e41e8cfe520a55abc9febc627f39bde708"
+    },
+    "i-shipped:hashing-large-value-parts-only-once": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6vr7t2c",
+      "docCid": "bafyreiewchldzkvtgink3vomd6xcv5yxhueeyavele3co5t3ba5y4rfipi",
+      "contentHash": "sha256:4bb9962b4d860733320aae9719b94330daff3f9bd89b20443c70f0ef5aef6446"
+    },
+    "i-shipped:holding-encrypted-writes-until-their-key-is-accepted": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6x5el2h",
+      "docCid": "bafyreiffyy7rqiensow64e33ye5b7o426uiuslesksh3f26j23fduaycdm",
+      "contentHash": "sha256:2a7254d069110e1e9b61576f710f2abc300af1ba045e0197540e3ac167c0a0bc"
+    },
+    "i-shipped:honouring-call-time-limits-inside-transactions": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam6ypb22z",
+      "docCid": "bafyreia7xxyssnf4ohthvdxrlyehks4vtj2vgfs7lzxkhzdjaicoplk76m",
+      "contentHash": "sha256:eaff26aca800fa5020af3adeb928825f5a724f26c5870da1159e743125f90664"
+    },
+    "i-shipped:including-a-sessions-own-writes-in-live-results": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam723nx2v",
+      "docCid": "bafyreidajnuvyrhkzm6vyttfqp3wtgk5i5hprp46hsjkiorpbraceknp7u",
+      "contentHash": "sha256:22af8fda4ebab841acbb64c493995c549f061f17615f2335a320154a47440ba5"
+    },
+    "i-shipped:including-space-members-in-generated-bindings": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam73o7423",
+      "docCid": "bafyreifdor3st6ymvojkge3g5ctdzzc7ohoqjashkugeqwt6usuf3g42ru",
+      "contentHash": "sha256:dc7643b0a8153125940b341827b1851840c42e58c74898a505ffa07215f8fe20"
+    },
+    "i-shipped:indexing-creator-policies-by-account": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam752vs2z",
+      "docCid": "bafyreieprdfyahglc7mkukbpvg2lt5k5rkwz77owskpz5c4o4ysm5d3rvu",
+      "contentHash": "sha256:d237e8db88ccf62828613d30a23fef45b1d14261d7eb2d6ebcdb1de784476e46"
+    },
+    "i-shipped:introducing-end-to-end-encryption-in-jazz-20": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam76mcp2n",
+      "docCid": "bafyreifqyysvybta53itabkixyb4mcfbbjcf72p5rm5wxnlsiisk3oxibu",
+      "contentHash": "sha256:c8e923344c596b474b4bd2302a953b463a31973932aca585701dfbb45a913472"
+    },
+    "i-shipped:keeping-a-test-helper-out-of-normal-builds": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7a6gl2h",
+      "docCid": "bafyreig6i5k5ddgbxrno2fqjcfdkia3wudxnd6sbo3ti3nbrqunu5krumm",
+      "contentHash": "sha256:b3b7353e1350d0931b86249ece6c460d9bd302f22ce67cca58ccfd6f4ae4458f"
+    },
+    "i-shipped:keeping-cached-rows-during-one-off-reads": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7bvrp2n",
+      "docCid": "bafyreihjerqkwx65b66gznjzlcpzoohecehewfk2r46trqmmifk7ret36m",
+      "contentHash": "sha256:0a47f0c0948db31df079c48337f3ea262f1c2dbc7b68cb233ff1ebc33dea3e7c"
+    },
+    "i-shipped:keeping-encrypted-data-readable-after-schema-changes": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7dhp32c",
+      "docCid": "bafyreibf5upb3e7oylegwhizozwxcw7bs2mmjb45hn24hcpsq3brzpglii",
+      "contentHash": "sha256:cc1b8778ff390931f5b436ff39d9a20c48134883960814b9de442edb3d98d438"
+    },
+    "i-shipped:keeping-long-encrypted-text-intact-after-merges": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7euix2n",
+      "docCid": "bafyreibjdqkatkn3nerulelywbhzqthydlyr4eokv4ooeucu3thpjul2ju",
+      "contentHash": "sha256:a9b89bf20b92c6785786285cbf720b114d9baf660123e66bb20e8acc82215395"
+    },
+    "i-shipped:keeping-members-connected-to-their-space-keys": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7gk3x2v",
+      "docCid": "bafyreihtfwpjlmmkg4zkpufqt5u572a7g5t57ginpc37oa22vccrocj7ty",
+      "contentHash": "sha256:db52f2f6f92d6e367c223c37502b068e41d7eca0b811d2111c66b95ffd248a2e"
+    },
+    "i-shipped:keeping-node-alive-while-encryption-waits-for-storage": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7i2qg23",
+      "docCid": "bafyreibh5wbnemkib4snxbiemsg3jfcunro6knmp7x5zegvvy6k6zunuje",
+      "contentHash": "sha256:f6a1d9345fbce0043e84c402a9f4161f7fe204d187bde30d27def04be141c68e"
+    },
+    "i-shipped:keeping-relay-progress-until-its-work-is-settled": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7jip32l",
+      "docCid": "bafyreihzmpujoyqss4k7gipouwiaovhs3gr72udmmawz3ghrivzhlllnoi",
+      "contentHash": "sha256:926188d46680667d75317b876a04ec8c88226dcef8b0dc39efd174aee7c3be48"
+    },
+    "i-shipped:keeping-repeated-row-versions-distinct-during-refresh": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7l3ee23",
+      "docCid": "bafyreiahbxahtgzmb6a6hjyaxcvrfrprt6myvtdxuma26q73bkzttmdjp4",
+      "contentHash": "sha256:fbc6b126bd97b866ba0366c45b1dfff9c7a320979690ffea8d126ca3317714d3"
+    },
+    "i-shipped:keeping-resume-points-when-asking-for-whole-rows": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7mhsc2j",
+      "docCid": "bafyreih67jfjeua5ewx4rebjsaqkh7ptnr5sckutrtkfgoih3thg2rjdne",
+      "contentHash": "sha256:fe4560b388f2e012f1c2e7e3cda4951e96f65e63f680b6d78121d6c396afb855"
+    },
+    "i-shipped:keeping-waiting-transactions-in-the-right-write-order": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7o3gh2n",
+      "docCid": "bafyreictsdb4nb7s3n7k3t7t6xtuhy2vbyjw56ckhgccmxr4wsj3zsa6wy",
+      "contentHash": "sha256:7f6a0a6cab4b4f15e8a999b103520f781e18ef6eb90ef574ef0a9fe881c600e9"
+    },
+    "i-shipped:keeping-writes-local-when-a-space-key-is-refused": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7s7hy2d",
+      "docCid": "bafyreibauzgxzowi34lvv6rl4azcka5pjxdyrkpeckjny6h5lsphpz5oyy",
+      "contentHash": "sha256:76e725d4b7275d7d025d0626bf43ac8c3818c48cc7e0cc21cc858a16c11c5e9e"
+    },
+    "i-shipped:letting-a-backends-first-read-wait-for-connection": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7tneq2d",
+      "docCid": "bafyreibcf3i3crwf5m4embng5x646zdrypiqvb3rtggupd22kznp5cr6am",
+      "contentHash": "sha256:9bd60387dbdb4153ab1f73fb846bbf130ade77079d5105ae0bb0c4be94fb6bd4"
+    },
+    "i-shipped:letting-a-tabs-first-read-wait-for-its-worker": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7v2ic2z",
+      "docCid": "bafyreigt7czl545nqegbq7aa5ma6jqiiyzn25ieaqskloe6rltntanv55m",
+      "contentHash": "sha256:851531c0fa5e6c482673d8027d57b602b1007cb3aa17121480418dae05bfcec7"
+    },
+    "i-shipped:letting-apps-list-and-remove-space-members": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7wp7s2z",
+      "docCid": "bafyreicihwfcc3btbmgrxnep2aoaqmj6aneag2klwi3oatepgod3rbekzu",
+      "contentHash": "sha256:4db0542c9ed7bb655ef715d36a421150e5617b0f1d34802b8a24e8bdeb704657"
+    },
+    "i-shipped:letting-encryption-keys-settle-merged-text": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7ydcl2l",
+      "docCid": "bafyreibu7o63s4ubrt3ukbjkktn6vqfiblhjgzxr34nhtja4igbvkfvfom",
+      "contentHash": "sha256:073340190e74038fd3291f5551ca0f90e9f118670f666476a832a00d6b35ec90"
+    },
+    "i-shipped:letting-go-tests-choose-their-own-port": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xam7ztop2v",
+      "docCid": "bafyreia57polepzueiwteuxiusrx36kfxtnouiqntqyaolxncsxddhvpfy",
+      "contentHash": "sha256:b0103c8bb74f94fc921bfee0bacbf829ccc098814d7e1bf8e8ede7ad4e909744"
+    },
+    "i-shipped:letting-the-core-announce-its-encryption-stage": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xama3ej72v",
+      "docCid": "bafyreibi6koiwgiswqthns6khzbgmtrefcf3gdqgyvwp5323lhdwxsuloq",
+      "contentHash": "sha256:18138a64f341a30f2fc49005522e16b55d3ad8046c078827fd034b45d91ced1b"
+    },
+    "i-shipped:limiting-schema-scans-on-hosted-workers": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xama62vl2l",
+      "docCid": "bafyreidl7re7htwfgcgycdvx52fpf66ykvlis3k3oakch2by7nkqwq3fnq",
+      "contentHash": "sha256:bd0d79dde8d932f83eef6e6c2182cd9e12846f36076e6ca5b8d3125d3b5b4fb9"
+    },
+    "i-shipped:limiting-the-history-read-used-to-decide-a-merge": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xama7ojw2q",
+      "docCid": "bafyreihsztwymt67zgkqx24amcwxikd3sjzxs22nnpw6e4vbxkarbfjahq",
+      "contentHash": "sha256:bd3f0dbdfc446a424806ff503e4fbd686e774a2a20e368959bf893ccd3d211c8"
+    },
+    "i-shipped:loading-a-smaller-browser-build-without-encryption": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamabadv2z",
+      "docCid": "bafyreiar2bwhjg62bzr2tjn7filebj2a2ehw7sncd27oifnpc3sarslr44",
+      "contentHash": "sha256:893294d8a7f6431b769966bbf30ebffa216c2b74e44e516e755f45770e48ef7c"
+    },
+    "i-shipped:making-cross-platform-text-checks-required-in-ci": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamaco4i2t",
+      "docCid": "bafyreifnpaha32njggibf75flrwo6juuldruap5cbtomwufxlbbrly2dn4",
+      "contentHash": "sha256:e07d68822368a9cd7cea33401ece3f38bec29c3090a09689cadb23a5a8c038d9"
+    },
+    "i-shipped:making-docs-and-access-benchmarks-steadier": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamae2kh2n",
+      "docCid": "bafyreid4wgvqwqfdklvpwi6yjfdm6r57bmsigmng5wffn4gyn6qcvrph7m",
+      "contentHash": "sha256:0f54dd5348ecc60c7bba6c410a241d21d58767fd9d98f4c3a9090507dede6934"
+    },
+    "i-shipped:making-encryption-available-in-the-typescript-api": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamafiq72v",
+      "docCid": "bafyreiejsojurvvvthbgqix3nujbugfrlp2hlbsy3zousrtxpc2vgivbha",
+      "contentHash": "sha256:86232a10e02c644b43682f275592f9a3f8e155fd5fcda0d01095fdc157529cf7"
+    },
+    "i-shipped:making-load-sensitive-tests-use-controlled-timing": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamah4t52z",
+      "docCid": "bafyreideolmq5vkkr2ikwcb36g2nirkuq5f4ye5ogjxacwniq4h37kwesa",
+      "contentHash": "sha256:d3588a2362417deff432ad1f88ffa5ecc13c796a46078aa5e4085a2af2acfad2"
+    },
+    "i-shipped:making-text-merges-consistent-across-platforms": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamaiibs2j",
+      "docCid": "bafyreiactvsklg4bx4pfkvxnv6hegbdsopwd73hoo3h3cizk5a6bgdtb64",
+      "contentHash": "sha256:6a8acce576d6daf1be346d711eee80fd86d9aec8df633010f02b8b680a4992c5"
+    },
+    "i-shipped:making-the-encrypted-chat-browser-test-stable": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamakgc52z",
+      "docCid": "bafyreiciiexnlzw23vlevysty74c7i5gz3e46tchg625rvvipu2n6nkjha",
+      "contentHash": "sha256:f506c6fe2e83fbe43784c3e388fd35c165af65ba1bf7dc0e6672a100c3760ef1"
+    },
+    "i-shipped:making-the-expo-fixture-test-reliable": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamaly3o2q",
+      "docCid": "bafyreidxg2ckpvo53wjwpdz5jdxmgdmieojr4wydwsnbghxjqjzsympdfi",
+      "contentHash": "sha256:e1e714380a71d218bf971fb10fc47eb720537ba57e9ad4655346dd58fb487a8a"
+    },
+    "i-shipped:making-the-merge-fuzz-test-fail-on-relay-errors": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamanjxg23",
+      "docCid": "bafyreigpw77wekldr4nkhcxfybbyhnt7awqndiak4kypokgnxhyhy3js5u",
+      "contentHash": "sha256:3cc03f0980ddc3e14ffd7f0c4c354217e252070b07122a76ce4b73280f563996"
+    },
+    "i-shipped:making-the-storage-retry-test-wait-for-any-change": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamap2rw23",
+      "docCid": "bafyreidu6n22y3onu4hgs6do75nqok626vkebztv25ol5vuxprfmbplxvm",
+      "contentHash": "sha256:9edfa909bc498281e15f6e38e949bafe7d5de431e285bbf3cc3694dd0dff3092"
+    },
+    "i-shipped:notifying-native-encryption-when-its-link-drops": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamaqhnm23",
+      "docCid": "bafyreif3sshbuognneuvzsb6gbhhragrsmxom5enwa63wczm2v57c7qo64",
+      "contentHash": "sha256:d6f34254b4d9466311b78d0943c2fb04ce5c5d80a049d5bcbe7106f4e2aba44c"
+    },
+    "i-shipped:opening-encrypted-live-queries-as-soon-as-storage-responds": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamarwfi2t",
+      "docCid": "bafyreiainrxj73evzpfzeajuytf2e5zllzxenufacecmqju5pc2r3pgffy",
+      "contentHash": "sha256:7c749164bcff4ab53c4671de23649b74f4a4027d726616fb53d40f598bea7b63"
+    },
+    "i-shipped:opening-node-backends-without-account-keys": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamatqvs2z",
+      "docCid": "bafyreibkgj5w6u4o4ctk5p3hjqzxeivnffv7m5bveu3fom3aul5coj3bf4",
+      "contentHash": "sha256:9536f93d4b77809cdb97bf6b8b43b8568811041797268161c14beb68c08672f2"
+    },
+    "i-shipped:opening-subscriptions-after-a-live-link-drops": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamavl7l2c",
+      "docCid": "bafyreibpklxr6klkozfgmex3jm3scdollkr5bj6txa3po3wiqkvji735t4",
+      "contentHash": "sha256:2b109e0b761901a3d0c6a3ae7d51b97680aadcbfe4621cc623a34d85505e2350"
+    },
+    "i-shipped:pinning-each-text-column-to-a-merge-rule": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamawwwh2v",
+      "docCid": "bafyreihzvcr26l4zz4hpjjldn3vgqvfvepifsuampaldujo37fcfqzrmhu",
+      "contentHash": "sha256:1901884f2e5c425a317e6ddfaded0e1d7fd10a7b9c101ecc08f48a7c8ac14384"
+    },
+    "i-shipped:preserving-exact-json-numbers-when-reading": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamaygju23",
+      "docCid": "bafyreifkbgc5dofv3cx7hu3o2qwrsosn2pck4kajvbumtbxyo57wobitua",
+      "contentHash": "sha256:78bfee9ca89360024cc51a28c5efbfbb6befe394db36f194bb2339a4e3f751b8"
+    },
+    "i-shipped:preserving-old-migration-targets-across-a-third-version": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamazvya2d",
+      "docCid": "bafyreidtc4dhmoeijarfuy4q7jvyn56rindqscyeqya47onfgvzkea6dxm",
+      "contentHash": "sha256:6c6f50132e7a60acb875a3b6918e4ad3bd4007e488e22c72db74812abac70258"
+    },
+    "i-shipped:preserving-read-choices-in-go-query-chains": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamb36ge23",
+      "docCid": "bafyreieaiz4uxd35m4ns7wz4e3t2a7tohom54bl6upe654uydkmjbaulka",
+      "contentHash": "sha256:5f6da757a583440399917c3906587d47598267e71f5913cf06e30e6498e78154"
+    },
+    "i-shipped:publishing-migration-snapshots-after-their-declarations": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamb4jfe23",
+      "docCid": "bafyreidknefzlt6dfw7ifvmgmeeib7n44lrhpqc7gqvn7kzh6rb4sdh57m",
+      "contentHash": "sha256:68886702ff15507ebd27d3f03cd47f6c636f5cef987e3314f9a315d9fde78325"
+    },
+    "i-shipped:publishing-post-quantum-encryption-keys": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamb62bo23",
+      "docCid": "bafyreicz3dqfctyzfzfygfb5uobvfuy7j2uaowxtz5ugci7fj22nb2dnsq",
+      "contentHash": "sha256:ef2292e680dae496550b0710222bf04a3dfa0c4c17d3bc57b521477b3c1e75d3"
+    },
+    "i-shipped:reading-erased-state-together-with-the-row": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamb7ir72v",
+      "docCid": "bafyreigigoyjr3cojpsw5c7uyqzags4usuvripimz33qwvfbgqv2s67kay",
+      "contentHash": "sha256:84681ce3bf787dee0579519dedbbd25a97ffc9fd50211d45c80129cb2cf2f6a0"
+    },
+    "i-shipped:recording-merge-decisions-for-encrypted-text": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xambb6wd2l",
+      "docCid": "bafyreihbpri2eivyjynmjffxqwv7lpgbpbiwlj6bxtcarzbxteiopajsxy",
+      "contentHash": "sha256:03e54e5f735d6f40a4c8a163a0dc9163c1e343c92c9606ce5515268de9861622"
+    },
+    "i-shipped:reducing-encryption-costs-as-history-grows": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xambd2u32c",
+      "docCid": "bafyreic44coicj4qltuhm6pvxhtk2jmg4m54rszigfizncz56qsmjgbnte",
+      "contentHash": "sha256:20cd2cfadd948a65f2887691b3b220b546e8d790339a0f2dfd119d2017611f1a"
+    },
+    "i-shipped:rejecting-a-changed-encryption-root-as-a-fork": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xambegd423",
+      "docCid": "bafyreigihfktlm5xc7532iamc2oewvmwf3czimsnwrniwfc57zsjxvwfvy",
+      "contentHash": "sha256:6bfca9259cf795ee28541b6594a083d7366c4d95090794f5a714243105d0302f"
+    },
+    "i-shipped:removing-replaced-key-deliveries-from-the-server": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xambjvpa2d",
+      "docCid": "bafyreibr6dsykw4ic2xns3zlsk5iklhqf4lko2g6uxvcy64jt647pe24y4",
+      "contentHash": "sha256:4e64693914363488c85b84bd75253b07c3d6a7656813aebe5578fcae43869363"
+    },
+    "i-shipped:repairing-encrypted-streams-after-member-removal": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamblcjl2c",
+      "docCid": "bafyreiazdhbnjldqjawsswstkjhv3ihemgizhndbf7ftia2tdi4qaghh7y",
+      "contentHash": "sha256:edeb13a0df533101c460e98d6047fc55b73e198fa38563fea98384e981648759"
+    },
+    "i-shipped:repairing-encrypted-tables-row-by-row": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xambref52z",
+      "docCid": "bafyreibettadltirifyzybtfb7lxy7dgm5jhk7dlvomx6yf45oj4dyxcwe",
+      "contentHash": "sha256:87579bf9ea51164387ffd11b878515fef773c96db131483e881adffb3c73c869"
+    },
+    "i-shipped:replaying-encrypted-spaces-and-account-keys": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xambusqe23",
+      "docCid": "bafyreicf5xm56ig7rhrnznpf3enppg445nxi4y3nw2mn3cydm7g5qresfi",
+      "contentHash": "sha256:9cc44407ee3b7999ad64fce2011de5ab4c8871ba347fdcf5fced29f0082e4ecc"
+    },
+    "i-shipped:replaying-only-new-edits-to-a-large-value": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xambwbfl2z",
+      "docCid": "bafyreieviidatvmfx6ahyw67y4nvk64kjy2lhcqvzxi6ecioaxdvm7bopi",
+      "contentHash": "sha256:01751809e1b81321d7e279688fb7107319eb00ba403b9dab4651fdc01db14ad0"
+    },
+    "i-shipped:reporting-the-sessions-real-expiry-after-sign-in": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xambxsty2d",
+      "docCid": "bafyreib5me7ignafnl2ykot64fdvfruqdrkxcyqrw6u4rtfn2pizdg7jji",
+      "contentHash": "sha256:34526c9fa8aa9d3f15baaa332f9d208cc4c77d2c541e5445658244eede299e2f"
+    },
+    "i-shipped:reporting-when-a-ledger-read-reaches-its-authority": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xambzflh2n",
+      "docCid": "bafyreiedyo4aihviqa74oeta4v6iit4mtzqvsh2rjt5nueinneexuac5ea",
+      "contentHash": "sha256:723e30e4ace6b6fdfdde30d09d2c122f898a582d3d380f520ef12f0c3fbb6d8e"
+    },
+    "i-shipped:reporting-why-an-encryption-delivery-pass-failed": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamc2x5d2l",
+      "docCid": "bafyreiewtykdwhl2zpp4onr6gufnml7sthdzcv3vpicki5bb3fix6qujhy",
+      "contentHash": "sha256:3c420886556ed46ba8b57f5004e29050eb41314de88f2388b8e30fc8ba005892"
+    },
+    "i-shipped:reporting-writes-that-fail-after-a-wait-is-cancelled": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamc4gb72n",
+      "docCid": "bafyreif4tdvot2hz5fxnd4urqyqgs5addqfgqyqw2435lzg5ays2zqhmcy",
+      "contentHash": "sha256:a66af8a860ce8887b5742c0cab92c049f4ccaa785f8b903e0ce35ac15431d13d"
+    },
+    "i-shipped:restoring-a-missing-test-comment": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamc5x5a2d",
+      "docCid": "bafyreide2ig54ay7hw7e6vk7kek6nycdmoxugfds3775gbo4nffp3kovay",
+      "contentHash": "sha256:5933a9dc5d30254851e7f156040a54a1bb54f6d77efe5dccab5e63e2118cd8ae"
+    },
+    "i-shipped:resuming-key-checks-from-trusted-history": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamc7f432c",
+      "docCid": "bafyreihgawo6rntt4qa32spuep4zcuehpj3kgfre3jb4tfotb2du2jordi",
+      "contentHash": "sha256:a9152fc2b269eaea49101b830d485043c2c3850fe4105a59cd14a60c00863187"
+    },
+    "i-shipped:resuming-one-off-reads-with-session-claims": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcat3y2d",
+      "docCid": "bafyreiam635k52cl7rm7a7oaestoqs4yx4e622az4lm2465dxnn44asitq",
+      "contentHash": "sha256:4d5bb6231c9edcdf74e770e4abf2b2fecd51d7b3e45bd778b35036f8786c8100"
+    },
+    "i-shipped:resuming-transaction-reads-from-their-snapshot": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamccao72v",
+      "docCid": "bafyreidf4pawvcyswu2u6xspj6fton2hvimvymq6u34yln7j2sqxsmtxyq",
+      "contentHash": "sha256:0b7508d25a1073f0937636327d52dc305c16398d37f182979edc7b77bc5fdff8"
+    },
+    "i-shipped:retrying-key-deliveries-and-rotations-until-they-finish": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcdrvh2v",
+      "docCid": "bafyreibdk4m2znbyzzhzjfmhz7c6ta2bval6pfx6j7746xmd6tb7n7lnee",
+      "contentHash": "sha256:03501a7d7a5ebc9f5468614b256d59d3e3e4eefcfdbb0ca7459dc680982db5ca"
+    },
+    "i-shipped:retrying-member-key-delivery-until-it-succeeds": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcf3z32z",
+      "docCid": "bafyreigixagjvk6pl3xgpnjshvuxnqi7no375a5yf2xiqh3knz4ytmtyly",
+      "contentHash": "sha256:f575f0de8a36cab4184e155adf82c77190a5521161ec0498067bd1a2a74d64f0"
+    },
+    "i-shipped:returning-the-offline-error-for-failed-key-delivery": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcgr772v",
+      "docCid": "bafyreibxhuceorxjmusspzotu4uet65zuwx63qrxtpnqztvm32rjmsxjvi",
+      "contentHash": "sha256:570718411f80a776dde88779fd7e11a3599869e00791521b9736198bee6ac892"
+    },
+    "i-shipped:returning-whole-rows-requested-through-a-branch": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamci7ds2j",
+      "docCid": "bafyreig4hgzzujdfki4aya4wjc4rwpi4klq5cc7k5l7ag7tjtw7hldxlsy",
+      "contentHash": "sha256:c3a96161f5a4a4ee7a0c4811827420a20df432a70d8c925662a5b5ac23143d4c"
+    },
+    "i-shipped:reusing-device-key-checks-between-requests": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcjxmd2l",
+      "docCid": "bafyreido3zqrhgicjj2jzqrggoxv3p53qcefbswajp7i5f3m7nqgwrjrfa",
+      "contentHash": "sha256:5876c0723141762b202f16db15c46792ae456acf534bc00f38183c8e6916db85"
+    },
+    "i-shipped:reusing-only-the-changed-tokens-in-text-diffs": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamclkw72v",
+      "docCid": "bafyreidzxnq7zkdbirndfu5wryfx35kt3q7l6bfqaul2tcu4hawc2ikrsy",
+      "contentHash": "sha256:096ccf3b8628f6faf440e2d69c258711063be49ae3ca812152cd71097f8b89cf"
+    },
+    "i-shipped:reusing-token-boundaries-in-encrypted-text-merges": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcn4ii2d",
+      "docCid": "bafyreifu65ghh6p7h2fixzphmvvdx5c3lnhfrtfdomhvhr2wapxh7k4s2y",
+      "contentHash": "sha256:bdabcdca42e2fe32f5241e8260b39a278663db7ab17d49c1bb7cc6049dca668a"
+    },
+    "i-shipped:reusing-unchanged-text-during-merges": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcolgl2c",
+      "docCid": "bafyreidyebo6pcd62vtke7ee2ulbstsq5zofrjt6imbamiomrbc3tallqq",
+      "contentHash": "sha256:2e83e8f472e7eee809fe80ad1b3b581492e19e5d8607d93a3d613406a1e0d665"
+    },
+    "i-shipped:rewriting-encryption-guides-in-plain-language": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcpzte23",
+      "docCid": "bafyreicmqtuwgzpe5yxaehpkb37yhxg4v3gwlcm3zbko5oivjjmvndum5q",
+      "contentHash": "sha256:dd52ef8c6e1a9ca29e36da5148cca81f4f72769b42119b14bc62fdbe45b2f776"
+    },
+    "i-shipped:running-encrypted-apps-on-the-hosted-worker": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcrn6q2d",
+      "docCid": "bafyreibjzz33nkzcl7zrlp6lutxzg65cdllgjrrl5h6fzn4r2ts23vfkam",
+      "contentHash": "sha256:af50e0b93dc0e96a2f65f1b1739e772f8aed7b8526c0f609c9a5901183d17fc2"
+    },
+    "i-shipped:running-encrypted-rust-apps-on-one-native-host": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamct4ld2l",
+      "docCid": "bafyreicrqo7xlviwoufq4f5rjhlrslpy6e5ee2ucly7mfh7zff2hjr7txi",
+      "contentHash": "sha256:cde41c14e43d8b2cb5f1515e758bb8bfa1afda67056af2f66a5d60982c3e2c05"
+    },
+    "i-shipped:sampling-short-stage-plan-benchmarks-more-often": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcup4i2t",
+      "docCid": "bafyreif3v6wxpzmyb7g2nme7ljaqy6sirmo2vw32q2r4giepvdhdf7gdkm",
+      "contentHash": "sha256:10048058fbff12d3d1e2c2f3c29bff89b5bc77a1c547f33172e281f3ae16f443"
+    },
+    "i-shipped:saving-a-post-quantum-recovery-commitment-at-sign-up": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcw55e23",
+      "docCid": "bafyreihu5tnwxk3sphcbboxpw36f2rfhfpidfx3umnrl6f6vxclfvcjffa",
+      "contentHash": "sha256:c6efc096e4eaef0de4773740649cc5cb7e8f88ffa6e4eca5577a26db359bf7ad"
+    },
+    "i-shipped:saving-encrypted-text-merges-as-resolution-rows": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcxkcp2v",
+      "docCid": "bafyreieehzlepgnedlysji2zo7bkklhahx3neew4tf53kee6rnzj5oz5ve",
+      "contentHash": "sha256:cc98760562639775226a78fe40bafefe2955b7828372f54de00a35bc68bfc94b"
+    },
+    "i-shipped:saving-go-app-data-to-disk-by-default": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamcyy7h2v",
+      "docCid": "bafyreihtratjuatm2uobxcrm7gvjp5kaq3dhuvf6ehbaomvv6rhfx32nga",
+      "contentHash": "sha256:8d22fa7e5b88cd8af2d2ed606b1a02d956689feb33c7ccfbc93409e876860197"
+    },
+    "i-shipped:saving-only-encryption-keys-that-cannot-be-rebuilt": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamd2itw23",
+      "docCid": "bafyreidj67wtwezojm3wjum5cuym37q32nbjcdwqtzwkz334zsy2bopeta",
+      "contentHash": "sha256:9ad88e64bee3b3488d164d38dc735ec2ab97edebebad113ddac754eec0bea385"
+    },
+    "i-shipped:saving-transaction-snapshots-only-after-a-read-works": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamd44o32l",
+      "docCid": "bafyreigu5kgmlqy24atyccucfzmviqtcr4tgbjezpdctwbo5fbbzu7yy54",
+      "contentHash": "sha256:24da125e36b66c3311012bf14e90d7271a507aa7f3e8a5f91e78434be6574ec3"
+    },
+    "i-shipped:sealing-and-opening-client-data-with-local-keys": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamd5pz32h",
+      "docCid": "bafyreidl34nj2l35ynbjdf5kqy5wyhfnm4thacz5xy4sts7wyoxjdpwhoe",
+      "contentHash": "sha256:d666ced52050db22fd63cfadc52b10e3edd861eb233d6fb6a13f8acf1e6c25fb"
+    },
+    "i-shipped:sending-large-schema-defaults-in-smaller-pieces": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamd7egh2n",
+      "docCid": "bafyreicaznmjm6kyhrc42prktv7y7h7tfnxsncvelruf3ro6lsv6tn3niq",
+      "contentHash": "sha256:024634efc16ea2066e4282bc1c4a9b00137faa09ee4357e4df8c2a7af081274e"
+    },
+    "i-shipped:sending-the-data-replicas-need-for-text-merges": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdatid2v",
+      "docCid": "bafyreibrecrxvdfq5wf5zh452td3zja643ut6idr57aniib33zfdcmxnlu",
+      "contentHash": "sha256:4429fd6d2a2e1add37feb7e3cb64d044325a384587fcfee70a0624a33d357f23"
+    },
+    "i-shipped:serving-encrypted-apps-from-cloudflare-workers": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdcbso2q",
+      "docCid": "bafyreiffvr74n7qgw53vyn5whwkq6rvlfentnj3gyqnewsmjqfbo5vctwy",
+      "contentHash": "sha256:c69c54c6a7ac76c83f3b1395ad5c4915e3c94053747bf415e6321a20e5934d51"
+    },
+    "i-shipped:setting-the-groundwork-for-end-to-end-encryption": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamddqkq2t",
+      "docCid": "bafyreigrwqb4gmyciujdmu7jiwoc4ibcicvggdlruygka5qk4fqzmnnsx4",
+      "contentHash": "sha256:8ce0916599d5a157c15361ad646f6d2f7be1ff247e6a25848e949568d13a046f"
+    },
+    "i-shipped:sharing-a-private-store-across-browser-tabs": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdfc3q2d",
+      "docCid": "bafyreig5tkett3uwihgxsbwczq2csirlhrmzn23cqs4fgjakln52eg7efm",
+      "contentHash": "sha256:56cab7c9795ddf850c5b392c81a407b4af406d77cefb7f8dccca5160ad4ae905"
+    },
+    "i-shipped:showing-backend-connection-and-upload-status": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdgl7l2h",
+      "docCid": "bafyreia5ixcctj3hpzwblru744z6zs3qffvvno3kytzgjvjsujiqj5scpi",
+      "contentHash": "sha256:0d24def7cb4642952d33160b401f9a4120cef42b617d36e2fc78713f3781cd6e"
+    },
+    "i-shipped:showing-when-only-one-device-can-read-a-row": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdi2zp2v",
+      "docCid": "bafyreidepqlbgzzuozop2sqfefr5c7de2qqhc7nutuputs3z22u633ulau",
+      "contentHash": "sha256:23a66427c3c7625689e5679625d76dc5b41417fadb255a8635aec903d866bb24"
+    },
+    "i-shipped:signing-device-accounts-with-post-quantum-keys": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdjn7w23",
+      "docCid": "bafyreiazf5caf37mpn42saf7lidh4pwgkvjvgcyqpsv5ybnobfopyp6dpa",
+      "contentHash": "sha256:e557453f68972e75dc54815a0591a795fdcd86bc4b2e9b329bf7f889438d727d"
+    },
+    "i-shipped:simplifying-the-encryption-cleanup-work": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdl7x423",
+      "docCid": "bafyreifdngsmj2k3abmrby5ihqlhdg4liif62x33xx3jj2usfzpsuji6qq",
+      "contentHash": "sha256:5c358f8a9c29d77f3721bbea671baf6a05eac137f099651c2be28f1389908c99"
+    },
+    "i-shipped:skipping-production-reads-used-only-by-tests": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdnshs2j",
+      "docCid": "bafyreibkzf7ngxsar4b6chqmhwwdwzgxl5q22vheq67z472gjftgzint64",
+      "contentHash": "sha256:1669bb55ab88682491ea5f7f4847b6e2ce2d1af73d4796273de3871f3417c9d7"
+    },
+    "i-shipped:specifying-how-encrypted-text-merges-work": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdpkbx2v",
+      "docCid": "bafyreidhuqrsmtjc6p7yihr6xagl366oxytnpdh7w7hije3cgidafaumiu",
+      "contentHash": "sha256:c067420cb37784625e3f4c82a55b3dc15c28238500b0bcb7b383b8370249a5f7"
+    },
+    "i-shipped:speeding-up-browser-encryption-startup": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdrfdd2l",
+      "docCid": "bafyreihcyag4r2m5oh25tce4tq3rjyg3xmath5gvtovbhbboyxpla7fctq",
+      "contentHash": "sha256:4c5fdcdfd3a23a0a16bb848ab78795a2d0532bca3c1aa9928a8c8980d6da15d2"
+    },
+    "i-shipped:speeding-up-encryption-startup-and-first-reads": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdt22t2l",
+      "docCid": "bafyreibsxymwd5rxsi7fukdcbbf7a2r2rurpk3k3okno5zi77fv6vfbfsq",
+      "contentHash": "sha256:f01d8acc52afa05f4e3ee7843ff1d860e5b0261fba5ae53af727caf5b5789f15"
+    },
+    "i-shipped:speeding-up-past-time-reads-through-parent-rules": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamduiih2v",
+      "docCid": "bafyreidjeotsrzbzwfeu354bqzg3qymjbhviagzuub3fn67v3u72kwf77u",
+      "contentHash": "sha256:3ed19a458be8f535298e819dc5d42c901735ab0cb4a99e5e8ec45d06411fdedc"
+    },
+    "i-shipped:speeding-up-past-time-reads-with-shared-rules": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdvw472n",
+      "docCid": "bafyreihesefxtrjpkkdn3qglswstt5um3bs2fmo7c5m6u4tjdqhcerqpnm",
+      "contentHash": "sha256:a593a95d1a9b167c44531e19a1b82c06586d5d7b9cff3ccb2a6a3e5512df28e5"
+    },
+    "i-shipped:speeding-up-the-first-load-of-an-encrypted-space": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdxftp2v",
+      "docCid": "bafyreiabk5harjjhwgwq6u7emwol64hwbytahtjspe6eo3xuvh2gteerma",
+      "contentHash": "sha256:cda076d118f0a8f0aabb7e335829a476e810a727c0c9dc1c49f0db7ede4c6371"
+    },
+    "i-shipped:staging-only-the-final-nodes-of-a-consolidation": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamdywti2d",
+      "docCid": "bafyreiarxonnq53ug5ra75hoiuwkw26nxbyo7b2d3rmtyruvekg4tovvuy",
+      "contentHash": "sha256:c927a2c2efb849ab3baa6f1847a337ffe81684a7a7a22f759ed31a5be744d36a"
+    },
+    "i-shipped:stopping-older-key-rotations-from-undoing-newer-ones": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xame2idt2l",
+      "docCid": "bafyreieamqzvtb4a6kx43a22k4p5eyalhiilpg7gpvmc5k4o3yxmpsxa5y",
+      "contentHash": "sha256:b0870d8a75bae71c4190d0824e538e379f25cfd6a1bef6dd28cc0afd6fdc33c1"
+    },
+    "i-shipped:stopping-related-row-lookups-after-a-row-is-deleted": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xame3x7t2l",
+      "docCid": "bafyreib5i53rb7fcb3nrdk3ekyxfbcskujc2v4flgbyaezvryn5upwji4y",
+      "contentHash": "sha256:3a9ffdef196862d187cdf539fbfeab8cb6ebe7eca062f524054884bccd085d14"
+    },
+    "i-shipped:stopping-repeated-checks-on-every-encrypted-app-open": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xame5fkd2v",
+      "docCid": "bafyreig5b4s4jvtwiunvitmdo22nhidu7xuikxzoy7nngwtwmu67ytpwji",
+      "contentHash": "sha256:bb74e97239f9788fff1a9e1e05cd6b3c98823b16d98637ff9625540fce93a14d"
+    },
+    "i-shipped:taking-more-samples-in-live-app-benchmarks": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xame6tuu23",
+      "docCid": "bafyreihwyqxpzjayi52uohhdsmqq3n6enmcfeekm42elsnbxbrfg6gfzuy",
+      "contentHash": "sha256:7ab296474d49764e72a517033e0e9208e6fc706eb35f842d9ae8ce74ac721fb9"
+    },
+    "i-shipped:taking-more-samples-in-short-benchmarks": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xameagjq2t",
+      "docCid": "bafyreigmbnfht2e6ka7om7hynf7xlbfzpu65l5sohc2nferycdzk6datsu",
+      "contentHash": "sha256:a602d4dc3dba6ea561cb888f20d3e0220dcafc58999a1bdb3fe00b873edd4dd6"
+    },
+    "i-shipped:teaching-the-core-to-keep-post-quantum-device-keys": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamebxi62q",
+      "docCid": "bafyreidkwqwstkd4nze724a44iak6y4wmllg5pzm67xtsazo3jkhhf7tye",
+      "contentHash": "sha256:c7e6f802b1e678a2c6a9e97a57f038746e6cfa430c8a9b6a6524e3a2c290283d"
+    },
+    "i-shipped:testing-edits-while-an-encrypted-merge-is-pending": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamedhdg2q",
+      "docCid": "bafyreiea6xa2mcatbyp26mksv3yosviwmniejs335kepuxzi6jjxktegcu",
+      "contentHash": "sha256:070e563074555ffabb88a3106b1bad78744df0725e6e3cd1f5224e0bc1400057"
+    },
+    "i-shipped:testing-encrypted-apps-on-the-hosted-core": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xameewu72v",
+      "docCid": "bafyreiant745xr76oi4vxcbsft3j3lhcb55jau52g4ab37nfiobwwzfosq",
+      "contentHash": "sha256:79a07a19c3905bc1b4561d1b869f3d08c2ac4bb312b8f52364df862b41be1e7c"
+    },
+    "i-shipped:testing-encrypted-merges-inside-serial-transactions": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamegmzd2l",
+      "docCid": "bafyreicwdzwmfzcwmq7lgchdiphvka3dt5wahqa3cdf52bow4vwdgaaky4",
+      "contentHash": "sha256:997ed2862c1e984a69411149a011b94cc8101d047a9da99fbc51814e60f8056c"
+    },
+    "i-shipped:testing-encrypted-writes-through-a-hosted-socket": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xameign32l",
+      "docCid": "bafyreierl55jtotsdxntg3r6kaqlb27zfhd3k6bdwhm6auiccd2rsmut2m",
+      "contentHash": "sha256:16d14a88960ac5f7017c28cc21c6860f260febbc9399663aa18454bf9cbb7922"
+    },
+    "i-shipped:testing-reads-after-a-session-store-reopens": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamejtyd2v",
+      "docCid": "bafyreiehuk4nnxybbzflnv5vutwv72tozhflkrjyan4e5vsp562qm32zme",
+      "contentHash": "sha256:5baa62f914d3c7d73aa55c0179318f9af6ec6172a31068572a965503ecadab41"
+    },
+    "i-shipped:testing-snapshot-reads-after-access-changes": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamelbzd2h",
+      "docCid": "bafyreih6kl5kl36wznnsasltb2idpqwvga5ofamj43mcbbwh44yohodzjq",
+      "contentHash": "sha256:8bcdaed230c427420c25bb98f5ec03b407ff161d43c65fd5853416011b640c26"
+    },
+    "i-shipped:testing-upload-size-limits-without-a-race": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamemtn22j",
+      "docCid": "bafyreig4r7fpcdsqgvexm7c7rannhky5gosnejqj4ccxuigadssr73lusy",
+      "contentHash": "sha256:a61c6154323fb351e7703929f2b901e7a2ee68b8ce0ab886ae454aefd940ddd1"
+    },
+    "i-shipped:testing-whole-row-requests-in-encrypted-sync": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xameoeww2q",
+      "docCid": "bafyreib2nrxv4dy5ti3dtaxc2kvf6v6jpynwuet5kz3e4dsoh56256ehou",
+      "contentHash": "sha256:22ae06ac5be01ed078b1fd23a5ccf6a35abb41263d0ed36d4540a45b8c7a0db5"
+    },
+    "i-shipped:tidying-the-encryption-api-and-follow-up-work": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamepwd32v",
+      "docCid": "bafyreigweebjrlqdesmrrupbea6ykiggef2wjuxrmwwylenhkirxanj454",
+      "contentHash": "sha256:7cbce07fb34b4d48e9f6a491bb2349e6e2059999da458c0f62d48f499e11f062"
+    },
+    "i-shipped:updating-a-test-comment-about-link-detaching": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamerkyd2c",
+      "docCid": "bafyreih4ur2zag7vs73hqquooandmsue3xholyttae6hdo2pe74qwslkeu",
+      "contentHash": "sha256:ca02ee1ff7b9b9928cdd1ca41d229fa707d395441c0d83001f9cb0e7719a82a8"
+    },
+    "i-shipped:updating-the-encryption-branch-to-the-beta-release": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xametfja2d",
+      "docCid": "bafyreicxbjunlzagluv2k5ybksjqtl2j7xhbgytm4dqrymxttkxbufgely",
+      "contentHash": "sha256:717df3e5107968a9e78e1da2b1cd317bc4f4146490a3d11d238758848ad7d87d"
+    },
+    "i-shipped:using-the-real-app-id-for-native-encrypted-accounts": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamev5b22j",
+      "docCid": "bafyreie2a67k2zdp4n4x43vu7zcf4vtb52qmy2zgazcqvfca7j3gt3sily",
+      "contentHash": "sha256:386fc2cc72dc4898ce61aa2da969194d95f5e6c9586ada4ac5df62550f08020d"
+    },
+    "i-shipped:waiting-for-a-transactions-own-writes-in-ledger-reads": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamewryk2j",
+      "docCid": "bafyreihbl4wwv4lshotoj2mhuhlpvzwzurbwxpom7rg2oxakfzy6bzkuee",
+      "contentHash": "sha256:b09eed611ca0ad92b7fafcc425653ceb28ece04690ea8a8d13b73481239e6b5e"
+    },
+    "i-shipped:waiting-for-key-delivery-after-creating-a-space": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xameybe423",
+      "docCid": "bafyreibmnmz4ga6bb7x7yxfv6urytypztt2avi32tazatseoasug2cpl2i",
+      "contentHash": "sha256:23647ef61130d0db5db53532e433131fb1bec5a9cc56306d82a7b8b953c4f2aa"
+    },
+    "i-shipped:waiting-for-listeners-before-testing-signal-cleanup": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamezyjd2c",
+      "docCid": "bafyreiaeczvae6rdpm4f5iu7xorp2oyifjy3tufaumjyip4nruy62ngnky",
+      "contentHash": "sha256:b16526214cf05814107d90f766264acb8ddeb25af5aac1e67dc30934048b7c55"
+    },
+    "i-shipped:waiting-for-merge-inputs-in-server-backed-reads": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamf3gja2d",
+      "docCid": "bafyreihloq3qpzctwsxltiar52o3ggm2dhzky25pbfes27cuyqqidjjnea",
+      "contentHash": "sha256:b8ffaa7c31bd33c354dec95677f2f4c3f5ec0dbadd995b3a4e9c144749fb9987"
+    },
+    "i-shipped:waiting-for-missing-keys-before-answering-reads": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamf4tdl2c",
+      "docCid": "bafyreibf3xh4qfow3uj3zwztxypecjmf5o4wd26dhzyj2vssolcuaesku4",
+      "contentHash": "sha256:faf74ea658d0d3900942b6aff324a275695a827b82b1711e5afc83c1c3ff1edc"
+    },
+    "i-shipped:waiting-for-new-members-keys-after-a-member-write": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamf67h72v",
+      "docCid": "bafyreiek74e4kbujl32naumowpwhmiblkayt4jh7s5sti57p4shhwytiau",
+      "contentHash": "sha256:39568733b57c63b3ba2d192233a34f6920a1487f0802bd22d40fb797ca31f6e5"
+    },
+    "i-shipped:waking-encryption-work-when-there-is-work": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamf7q4d2c",
+      "docCid": "bafyreif3relinbbz2d5e4f4j6zfnvv4xnv6jwarjc7wmir6mxyhxlfm7ka",
+      "contentHash": "sha256:7eed79392c5b7899a415f3faca833e9186df6291c599567e5dbf7a7781725d71"
+    },
+    "i-shipped:warning-when-sign-out-could-remove-a-spaces-only-key": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamfb63d2v",
+      "docCid": "bafyreif4rllhnclz4scgrorke6m7a4vazsglnfjsobadtodhixmaikbeu4",
+      "contentHash": "sha256:59e7db81f00c5a2127279c06b306525aaa1025ffb24b60d9df90ac8b0fda6b72"
+    },
+    "i-shipped:writing-a-guide-to-the-encrypted-chat-example": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamfcqkp2v",
+      "docCid": "bafyreih4rsrm53qdya6v53t4j7gtlrnsp7csgpcuglf5n4cighcxwogx3i",
+      "contentHash": "sha256:bf4bbaff6c2028ac62f0f9083454cda76acb3b0bf4444deb8ad9263d3127db61"
     }
   }
 }
