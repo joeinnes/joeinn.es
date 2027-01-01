@@ -19,6 +19,7 @@ function checkTabs(main, active) {
   for (const [label, href] of [
     ["Daily", "/i-shipped"],
     ["Monthly", "/i-shipped/monthly"],
+    ["Annual", "/i-shipped/annual"],
   ]) {
     const link = links.find((match) => match[2].trim() === label);
     assert.ok(link, `Missing ${label} navigation link.`);
@@ -53,4 +54,22 @@ const headings = [...monthly.matchAll(/<h2\b[^>]*>([^<]+)<\/h2>/g)]
 assert.ok(headings.includes("September 2026") && headings.includes("August 2026"));
 assert.ok(headings.indexOf("September 2026") < headings.indexOf("August 2026"),
   "Monthly summaries must appear newest first.");
-console.log("Daily and monthly i-shipped views passed.");
+const expectedMonths = [2026, 2025].flatMap((year) =>
+  Array.from({ length: 12 }, (_, i) =>
+    new Date(Date.UTC(year, 11 - i, 1)).toLocaleDateString("en-GB", {
+      month: "long", year: "numeric", timeZone: "UTC",
+    }),
+  ),
+);
+assert.deepEqual(headings.filter((heading) => expectedMonths.includes(heading)), expectedMonths,
+  "Every month of 2025 and 2026 must appear exactly once, newest first.");
+assert.ok(!headings.some((heading) => /in review$/.test(heading)), "Annual digests must not appear in the monthly view.");
+const annual = readMain("i-shipped/annual");
+checkTabs(annual, "Annual");
+assert.doesNotMatch(annual, /<details\b|class="pagination"|class="pr-link-row"/);
+const annualHeadings = [...annual.matchAll(/<h2\b[^>]*>([^<]+)<\/h2>/g)]
+  .map((match) => match[1].trim());
+assert.deepEqual(annualHeadings.filter((heading) => /^(2025|2026) in review$/.test(heading)),
+  ["2026 in review", "2025 in review"]);
+assert.ok(!annualHeadings.some((heading) => expectedMonths.includes(heading)), "Monthly digests must not appear in the annual view.");
+console.log("Daily, monthly and annual i-shipped views passed.");

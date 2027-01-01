@@ -3,6 +3,7 @@ import GitHubLink from "../../components/GitHubLink.astro";
 import Layout from "../../layouts/Default.astro";
 import Nav from "../../components/NewNav.astro";
 import { marked } from "marked";
+import { archivedDigestFallbacks, digestPeriodKey, isAnnualDigest } from "../../lib/shipped-digest-periods";
 
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import {
@@ -25,9 +26,11 @@ interface ShippedItem {
   markdown?: string | null;
 }
 
-// Monthly digests, normalised the same way.
+// Period digests, normalised the same way.
 interface DigestVm {
   label: string;
+  start: Date;
+  end: Date;
   entry?: CollectionEntry<"shipped-digests">;
   markdown?: string | null;
 }
@@ -61,43 +64,51 @@ async function loadShippedItems(): Promise<ShippedItem[]> {
   return local.sort((a, b) => b.mergeDate.getTime() - a.mergeDate.getTime());
 }
 
-// Digests from the PDS with the same local fallback, newest first.
+// Prefer published records, supplementing missing periods from local content.
 async function loadDigests(): Promise<DigestVm[]> {
-  const pds = (await safe(fetchShippedDigests(), [] as ShippedDigestView[]))
-    .filter((d) => d.endDate instanceof Date && !isNaN(d.endDate.getTime()))
-    .sort((a, b) => b.endDate.getTime() - a.endDate.getTime());
-  if (pds.length > 0) {
-    return pds.map((digest) => ({
-      label:
-        digest.title ??
-        digest.endDate.toLocaleDateString("en-GB", {
-          month: "long",
-          year: "numeric",
-        }),
-      markdown: digest.summary,
-    }));
-  }
+  const byPeriod = new Map<string, DigestVm>();
+  const add = (digest: DigestVm) => {
+    const key = digestPeriodKey(digest.start, digest.end);
+    if (key && !byPeriod.has(key)) byPeriod.set(key, digest);
+  };
+  const labelFor = (start: Date, end: Date) =>
+    isAnnualDigest(start, end)
+      ? `${end.getUTCFullYear()} in review`
+      : end.toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
 
-  return (await getCollection("shipped-digests"))
-    .filter((d) => d.data?.end)
-    .sort((a, b) => (b.data.end?.getTime() ?? 0) - (a.data.end?.getTime() ?? 0))
-    .map((entry) => ({
-      label:
-        entry.data.title ??
-        entry.data.end.toLocaleDateString("en-GB", {
-          month: "long",
-          year: "numeric",
-        }),
+  for (const digest of await safe(fetchShippedDigests(), [] as ShippedDigestView[])) {
+    if (!digestPeriodKey(digest.startDate, digest.endDate)) continue;
+    add({
+      label: digest.title ?? labelFor(digest.startDate, digest.endDate),
+      start: digest.startDate,
+      end: digest.endDate,
+      markdown: digest.summary,
+    });
+  }
+  for (const entry of await getCollection("shipped-digests")) {
+    if (!digestPeriodKey(entry.data.start, entry.data.end)) continue;
+    add({
+      label: entry.data.title ?? labelFor(entry.data.start, entry.data.end),
+      start: entry.data.start,
+      end: entry.data.end,
       entry,
-    }));
+    });
+  }
+  // These two existing records were published directly to the PDS, not from MDX.
+  // Keep copies for an offline build without publishing duplicate records.
+  for (const digest of archivedDigestFallbacks) add(digest);
+
+  return [...byPeriod.values()].sort((a, b) => b.end.getTime() - a.end.getTime());
 }
 
 const ITEMS_PER_PAGE = 20;
 const { page } = Astro.params;
 const isMonthly = page === "monthly";
-const currentPage = page && !isMonthly ? parseInt(page as string) : 1;
+const isAnnual = page === "annual";
+const isDigest = isMonthly || isAnnual;
+const currentPage = page && !isDigest ? parseInt(page as string) : 1;
 
-const sorted = isMonthly ? [] : await loadShippedItems();
+const sorted = isDigest ? [] : await loadShippedItems();
 const totalPages = Math.ceil(sorted.length / ITEMS_PER_PAGE);
 const paginated = sorted.slice(
   (currentPage - 1) * ITEMS_PER_PAGE,
@@ -122,7 +133,9 @@ const groupedByDate = paginated.reduce(
   {} as Record<string, ShippedItem[]>,
 );
 
-const digests = isMonthly ? await loadDigests() : [];
+const digests = isDigest
+  ? (await loadDigests()).filter((digest) => isAnnualDigest(digest.start, digest.end) === isAnnual)
+  : [];
 
 export async function getStaticPaths() {
   const ITEMS_PER_PAGE = 20;
@@ -142,6 +155,7 @@ export async function getStaticPaths() {
   return [
     { params: { page: undefined } },
     { params: { page: "monthly" } },
+    { params: { page: "annual" } },
     ...Array.from({ length: totalPages }, (_, i) => ({
       params: { page: String(i + 1) },
     })),
@@ -281,13 +295,14 @@ const description =
   }
 </style>
 
-<Layout title={isMonthly ? "I Shipped... Monthly summaries" : "I Shipped..."} description={description}>
+<Layout title={isAnnual ? "I Shipped... Annual summaries" : isMonthly ? "I Shipped... Monthly summaries" : "I Shipped..."} description={description}>
   <Nav />
   <main class="mono">
     <h1 class="title">I Shipped...</h1>
     <nav class="view-tabs" aria-label="Contribution views">
-      <a href="/i-shipped" aria-current={!isMonthly ? "page" : undefined}>Daily</a>
+      <a href="/i-shipped" aria-current={!isDigest ? "page" : undefined}>Daily</a>
       <a href="/i-shipped/monthly" aria-current={isMonthly ? "page" : undefined}>Monthly</a>
+      <a href="/i-shipped/annual" aria-current={isAnnual ? "page" : undefined}>Annual</a>
     </nav>
     {
       digests.map(async (digest) => {
@@ -305,7 +320,7 @@ const description =
         </section>;
       })
     }
-    {isMonthly && digests.length === 0 && <p>No monthly summaries yet.</p>}
+    {isDigest && digests.length === 0 && <p>No {isAnnual ? "annual" : "monthly"} summaries yet.</p>}
     {
       Object.entries(groupedByDate).map(async ([dateKey, items]) => (
         <section>

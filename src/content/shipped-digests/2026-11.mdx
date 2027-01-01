@@ -1,0 +1,12 @@
+---
+title: November 2026
+start: 2026-11-01
+end: 2026-11-30
+created: 2027-01-01
+---
+
+November was largely about bringing end-to-end encryption to Jazz 2.0. I worked on the protocol and its shared Rust implementation, including encrypted cells, equality tokens, streaming data, key history, and encryption spaces that let applications share encrypted data with precisely the people who need it. A per-column opt-in allows the database to keep its existing query and permission behaviour where encryption is not needed. Encryption happens on the client before data reaches storage or the network; the backend does not need the decryption keys.
+
+I worked through the account and device lifecycle, from bootstrapping devices and recovering keys to sharing, removing members and rotating keys. I wired that into the TypeScript, browser, native and mobile surfaces, including private browser key storage and the native bindings. I also added the Cloudflare backend integration and encrypted chat examples, documented migration and the new APIs, and laid groundwork for post-quantum recovery commitments.
+
+Alongside this, I improved the query engine's handling of nested relations and cached limits, batched native subscription delivery, and pinned snapshots more reliably. I worked on reducing browser startup and caching costs and avoiding idle work until there was something to do.

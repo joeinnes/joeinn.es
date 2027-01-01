@@ -1,0 +1,14 @@
+---
+title: 2026 in review
+start: 2026-01-01
+end: 2026-12-31
+created: 2027-01-01
+---
+
+2026 was dominated by Jazz 2.0. Early in the year I worked across the new database's query engine, permission checks, transactions, authentication, TypeScript APIs and framework integrations, and helped build the documentation, CLI, MCP server and tested starter applications that made the new system accessible to developers.
+
+During the middle of the year I focused on local-first correctness and the boundaries between browser, native and backend runtimes. That included safe recovery of rejected writes and persisted transactions, WASM and SharedWorker bundling, consistent reactive subscriptions across frameworks, and concurrent merge strategies. Later I added computed columns, contextual row transforms and frozen branch bases, and improved query execution, permissions and offline reliability.
+
+The biggest milestone was shipping end-to-end encryption in Jazz 2.0. I worked on the protocol, encrypted storage and equality queries, account and device key management, encryption spaces, membership changes and rotation, and the cross-platform implementations. The database can synchronise encrypted data without the backend holding decryption keys. In December I added hybrid post-quantum signing and key encapsulation with migration policies, and worked on deterministic merging of encrypted text without exposing the plaintext to the server.
+
+I also worked on historical reads and time travel, with access checks against both current and historical permissions, and optimised the historical SQL paths. Performance work covered large text values, merge computation, encryption-key processing, subscriptions, SQL queries and browser startup. The year ended with Jazz considerably more capable as both a database and a foundation for collaborative, local-first applications.

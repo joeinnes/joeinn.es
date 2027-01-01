@@ -1,0 +1,12 @@
+---
+title: December 2026
+start: 2026-12-01
+end: 2026-12-31
+created: 2027-01-01
+---
+
+December brought the launch of end-to-end encryption in Jazz 2.0 and substantial work on post-quantum cryptography. I implemented composite signatures using Ed25519 and ML-DSA-65, and hybrid key encapsulation using X-Wing. These retain classical protection while adding post-quantum primitives, with explicit policy and migration stages for existing applications rather than silently accepting weaker keys.
+
+I also worked on deterministic merging of concurrently edited encrypted text. Clients with the right keys can compute and verify merges without the server seeing the text, including after offline edits and reconnects. A versioned merge contract and conformance tests keep outputs consistent across runtimes. I improved large-text storage and merge performance, and reduced the cost of processing encryption keys at startup.
+
+Another major theme was time travel: historical reads that respect both present-day and historical access policies, including across branches and transactions. I added historical query APIs and improved the SQL paths for resolving historical data. I also worked on keeping pending encrypted writes safe during key changes, detecting data that only one device could decrypt, and repairing affected rows. These changes make the advanced features more practical in real local-first applications.
