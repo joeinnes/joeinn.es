@@ -5620,6 +5620,61 @@
       "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shipped/3n5xamfcqkp2v",
       "docCid": "bafyreih4rsrm53qdya6v53t4j7gtlrnsp7csgpcuglf5n4cighcxwogx3i",
       "contentHash": "sha256:bf4bbaff6c2028ac62f0f9083454cda76acb3b0bf4444deb8ad9263d3127db61"
+    },
+    "shipped-digests:2025-01": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxsclnhc2n",
+      "docCid": "bafyreigcn52k3qy2bqykagr3etajohi7moxqzqqxvrxaehcuve6e6vttuq",
+      "contentHash": "sha256:c357ac8f447cf98a814b5cb083d39d93a635d4ad7e57f318d7b7f62bc69fa1a0"
+    },
+    "shipped-digests:2025-02": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxscorow2t",
+      "docCid": "bafyreidgsgedfuz66o5tt2oxs7rwk5zhcdbeon4pnwdprzoumtj2b5fbgi",
+      "contentHash": "sha256:e0ee4d97007ddf3817e7ff2e50997dd36da277317e6b6d52bb9c61b16bbe0280"
+    },
+    "shipped-digests:2025-03": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxscrqva2c",
+      "docCid": "bafyreiapecntwlty54ewyy646wsyjl363niaastqahjn6o5tqo2dftm5de",
+      "contentHash": "sha256:3e824efc49c01ee57a1d08865d22cec93377120fae4455e7cc68ca7cdceae1af"
+    },
+    "shipped-digests:2025-04": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxscumqw2d",
+      "docCid": "bafyreigfise6fuo6u3mlblwrw5ozrzp2py5nkng3rdwzt4reckv5npw45i",
+      "contentHash": "sha256:3bf801adc522af00fd3c2be57106dcb555bf9610f3e58f331ca0d6914b306eea"
+    },
+    "shipped-digests:2025-05": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxscxnmj2z",
+      "docCid": "bafyreieprbolumcdttppumneti5nubyw5z3afxxvgac5pgpzkicx3k4z3i",
+      "contentHash": "sha256:0889b92142d02882b4642520f4827a8292116650940fd276cf7ca2864c18e77b"
+    },
+    "shipped-digests:2025-06": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxsd2nlz2z",
+      "docCid": "bafyreibubhvydqduno5i4myh3fdqmjuto7fjzn4ykw3m3ywhbnw6rlmdtu",
+      "contentHash": "sha256:c97e77bae1c893a8571fc96af0222cf3488d1b63278286cf237ef17981923fe7"
+    },
+    "shipped-digests:2025-07": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxsd5nle23",
+      "docCid": "bafyreib4464fehboyhr7bffiuvl34jxwm3cw7nxwpraezxcrroyqpcnksy",
+      "contentHash": "sha256:75b38c5e9353bf2bc116403a05dfc90620438de50ef0831ffa30980e0b0569ac"
+    },
+    "shipped-digests:2025": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxsdajo52j",
+      "docCid": "bafyreiekncxgcdjw5j4yb2tmjfyrkgaizsihf54tgkdox3aiy6oszwjr3y",
+      "contentHash": "sha256:cb9f45aa7a61be83cee767d9e91c4bd02aa06bc468b7b17f8beb842a2331b7be"
+    },
+    "shipped-digests:2026-11": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxsddq3i2c",
+      "docCid": "bafyreid7oqicl6m5axcp4xmgsp633m3c2tb6ewg6va5qsr7psb6dgt3sgu",
+      "contentHash": "sha256:99bf5391f79482818544577a3fd55629c8fd3ab14de4fcc21dce68539a05235f"
+    },
+    "shipped-digests:2026-12": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxsdgoej2z",
+      "docCid": "bafyreif2u4igqfiyertfvcc5ghddemt6f73osapgxlgmy6yhz4ye7mmi3e",
+      "contentHash": "sha256:45f9eab5a86f2c3cbfe50b221252734240fafa0214c74338a28838d00628ee87"
+    },
+    "shipped-digests:2026": {
+      "docUri": "at://did:plc:me4kozmcrc74z2wgkvqvkbfd/es.joeinn.shippedDigest/3n5zxsdjlpf2j",
+      "docCid": "bafyreiajzucmucke7ggjq2ks2kkpweehqc5avl25owldcfhcpsu6sdy5ay",
+      "contentHash": "sha256:d980bb4317823d7cdb0fcf11a6585a13541b8356fb9e03e46a1a80434001b365"
     }
   }
 }
